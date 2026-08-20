@@ -1,4 +1,4 @@
-Başlıca Özellikler
+**Başlıca Özellikler**
 
 KARAKTER
 Ölümsüzlük [F1]
